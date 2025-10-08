@@ -1,0 +1,33 @@
+# Voice Assistant Requirements for claudeLifeV2
+
+# Core RealtimeSTT dependencies
+RealtimeSTT>=0.3.104
+torch>=2.0.0
+torchaudio>=2.0.0
+faster-whisper>=0.10.0
+pyaudio>=0.2.11
+webrtcvad>=2.0.10
+scipy>=1.9.0
+numpy>=1.21.0
+
+# GuidedCapture dependencies
+guided-capture>=1.0.0
+openai>=1.0.0
+anthropic>=0.20.0
+
+# Audio processing
+soundfile>=0.12.0
+librosa>=0.10.0
+
+# Async support
+asyncio-mqtt>=0.16.0
+aiofiles>=23.0.0
+
+# Utility libraries
+python-dotenv>=1.0.0
+pathlib>=1.0.0
+typing-extensions>=4.0.0
+
+# Optional GPU acceleration (install manually based on CUDA version)
+# torch==2.5.1+cu118  # For CUDA 11.8
+# torch==2.5.1+cu121  # For CUDA 12.X
